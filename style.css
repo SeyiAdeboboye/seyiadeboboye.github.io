@@ -52,3 +52,6 @@ body{font-family:'Newsreader',Georgia,'Times New Roman',serif;font-optical-sizin
 #service>.review-service{width:100%;margin-top:22px}
 .journal-reviewing{margin-top:22px}.journal-reviewing h3{font-family:var(--font-editorial);font-size:1.125rem;font-weight:500;margin:0 0 12px}.journal-reviewing .review-service{margin:0;font-style:normal}
 
+
+/* Keep the mobile portrait, action and profiles centered as one group. */
+@media(max-width:650px){.hero{grid-template-columns:minmax(0,1fr)}.hero figure{width:100%;max-width:280px;justify-self:center}.hero figure .hero-links{flex-wrap:nowrap}.hero figure .button{white-space:nowrap;text-align:center}.hero figure .profile-links{flex-wrap:nowrap;justify-content:center;gap:12px}.hero figure .profile-icon{flex:0 0 42px}.hero figure figcaption{width:100%;text-align:center}}
